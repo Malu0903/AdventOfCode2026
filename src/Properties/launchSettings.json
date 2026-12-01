@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AdventOfCode2026": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Dev\\DesktopApps\\AdventOfCode2026\\src"
+    }
+  }
+}
